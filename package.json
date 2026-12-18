@@ -1,0 +1,11 @@
+{
+  "name": "the-return-relay",
+  "version": "1.0.0",
+  "main": "TheReturnRelay.js",
+  "scripts": {
+    "start": "node TheReturnRelay.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
